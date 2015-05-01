@@ -7,5 +7,5 @@ The "version" column contains an ascending numerical identifier where the curren
 
 Every insert also updates all previous versions by version+1. This is best done in a trigger, such that the DAO doesn't need to worry about it and just simply pushes an insert into the table.
 
-
+In the future, there will be a "time-line browser" which allows someone to browse through time and see how the count evolved, on the screen. This is future functionality. 
 
